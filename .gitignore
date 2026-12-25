@@ -1,0 +1,3 @@
+# Local / pack resources — do not commit
+resource/
+.cursor/
